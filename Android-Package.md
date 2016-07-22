@@ -1,1 +1,8 @@
-- [Android Fontawesome, material icons .. ](https://github.com/mikepenz/Android-Iconics)
+- ButterKnife : Field & method binder : https://github.com/JakeWharton/butterknife
+- Date & Time (Joda Time) : https://github.com/dlew/joda-time-android
+- Fontawesome, material icons .. - https://github.com/mikepenz/Android-Iconics
+- About screen - https://github.com/mikepenz/AboutLibraries
+- Circle Image View : https://github.com/hdodenhof/CircleImageView
+- Glide Image cache/downloader :   https://github.com/bumptech/glide
+- Picasso Image cache/downloader : http://square.github.io/picasso/
+- Android image cropper : https://github.com/ArthurHub/Android-Image-Cropper
